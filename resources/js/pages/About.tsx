@@ -1,8 +1,8 @@
 export default function About() {
   return (
-    <div>
+    <section>
       <h2>关于 TaskFlow</h2>
-      <p>一个用 Laravel + React + Docker 搭建的任务管理工具。</p>
-    </div>
+      <p>Laravel + React + TypeScript + Docker 搭建的任务看板。</p>
+    </section>
   )
 }
