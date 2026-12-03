@@ -10,6 +10,10 @@ class Task extends Model
 {
     use HasFactory, SoftDeletes;
 
+    public const STATUSES = ['todo', 'doing', 'done'];
+
+    public const PRIORITIES = ['low', 'medium', 'high'];
+
     protected $fillable = [
         'title',
         'description',
@@ -22,10 +26,7 @@ class Task extends Model
     ];
 
     protected $casts = [
-        'due_date' => 'date',
+        'due_date' => 'date:Y-m-d',
         'position' => 'integer',
     ];
-
-    public const STATUSES = ['todo', 'doing', 'done'];
-    public const PRIORITIES = ['low', 'medium', 'high'];
 }

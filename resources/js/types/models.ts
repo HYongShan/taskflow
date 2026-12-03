@@ -1,4 +1,5 @@
 export type TaskStatus = 'todo' | 'doing' | 'done'
+
 export type TaskPriority = 'low' | 'medium' | 'high'
 
 export interface Task {
@@ -17,7 +18,7 @@ export interface Task {
 
 export interface CreateTaskForm {
   title: string
-  description?: string
-  priority?: TaskPriority
-  due_date?: string | null
+  description: string | null
+  priority: TaskPriority
+  due_date: string | null
 }
